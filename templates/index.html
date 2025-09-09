@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>India-USA Trade Data</title>
+</head>
+<body>
+    <h1>India-USA Trade Data Visualizations</h1>
+    {% for key, plot in plots.items() %}
+        <div style="margin-bottom: 30px;">
+            <h2>{{ key.replace('_', ' ').title() }}</h2>
+            <img src="{{ plot }}" alt="{{ key }}" width="600">
+        </div>
+    {% endfor %}
+</body>
+</html>
